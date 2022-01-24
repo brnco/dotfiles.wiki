@@ -49,6 +49,15 @@ Arch Linux based single display desktop recycle build
 
 hey next time to you upgrade which should be soon, write it up - probly just need to check linux version compatibility
 
+#### building
+
+##### dwm and dmenu
+
+
 ### 2018_0687
 
 MacOS based MacBook Pro from work
+
+#### getting brew without root
+
+# 
